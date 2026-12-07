@@ -1,0 +1,31 @@
+# ---------- Notebooks ----------
+notbooks/
+notebooks/
+.ipynb_checkpoints/
+
+# ---------- 原始資料集（下載的影像） ----------
+data/
+
+# ---------- 程式匯出的資料 ----------
+# extract_features.py / dedup.py / inject_duplicates.py 產生的特徵 .npy
+features/
+# run_experiment.py 產生的實驗結果 CSV
+results/
+# plot_results.py 產生的圖與表
+figures/
+*.npy
+*.npz
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ---------- 編輯器／系統 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
